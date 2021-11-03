@@ -21,7 +21,7 @@ This is a simple classic arcade game in 2D (tennis video game) created for the s
 
 **Sources**
 
-This game is based on  Based on this Udemy course: https://www.udemy.com/code-your-first-game/.
+This game is based on this Udemy course: https://www.udemy.com/code-your-first-game/.
 
 **Author**
 
